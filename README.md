@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#313](https://github.com/9renpoto/win/pull/313) in [9renpoto/win](https://github.com/9renpoto/win)
-2. ℹ️ Assigned PR [#313](https://github.com/9renpoto/win/pull/313) in [9renpoto/win](https://github.com/9renpoto/win)
-3. 💪 Opened PR [#313](https://github.com/9renpoto/win/pull/313) in [9renpoto/win](https://github.com/9renpoto/win)
-4. 🎉 Merged PR [#495](https://github.com/9renpoto/dotfiles/pull/495) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
-5. 🎉 Merged PR [#494](https://github.com/9renpoto/dotfiles/pull/494) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
+1. ❗ Opened issue [#164](https://github.com/9renpoto/casemd/issues/164) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
+2. ❗ Opened issue [#161](https://github.com/9renpoto/casemd/issues/161) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
+3. ℹ️ Labeled issue [#164](https://github.com/9renpoto/casemd/issues/164) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
+4. ℹ️ Assigned issue [#164](https://github.com/9renpoto/casemd/issues/164) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
+5. ❗ Opened issue [#163](https://github.com/9renpoto/casemd/issues/163) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
 <!--END_SECTION:activity-->
