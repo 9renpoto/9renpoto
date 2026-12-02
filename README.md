@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#323](https://github.com/9renpoto/time-wise/issues/323) in [9renpoto/time-wise](https://github.com/9renpoto/time-wise)
-2. 🎉 Merged PR [#327](https://github.com/9renpoto/time-wise/pull/327) in [9renpoto/time-wise](https://github.com/9renpoto/time-wise)
-3. 🔒 Closed issue [#160](https://github.com/9renpoto/casemd/issues/160) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
-4. 🔒 Closed issue [#164](https://github.com/9renpoto/casemd/issues/164) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
-5. 🎉 Merged PR [#168](https://github.com/9renpoto/casemd/pull/168) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
+1. ℹ️ Assigned PR [#498](https://github.com/9renpoto/dotfiles/pull/498) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
+2. 💪 Opened PR [#498](https://github.com/9renpoto/dotfiles/pull/498) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
+3. 🔒 Closed issue [#323](https://github.com/9renpoto/time-wise/issues/323) in [9renpoto/time-wise](https://github.com/9renpoto/time-wise)
+4. 🎉 Merged PR [#327](https://github.com/9renpoto/time-wise/pull/327) in [9renpoto/time-wise](https://github.com/9renpoto/time-wise)
+5. 🔒 Closed issue [#160](https://github.com/9renpoto/casemd/issues/160) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
 <!--END_SECTION:activity-->
