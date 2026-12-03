@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#498](https://github.com/9renpoto/dotfiles/pull/498) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
-2. 💪 Opened PR [#498](https://github.com/9renpoto/dotfiles/pull/498) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
-3. 🔒 Closed issue [#323](https://github.com/9renpoto/time-wise/issues/323) in [9renpoto/time-wise](https://github.com/9renpoto/time-wise)
-4. 🎉 Merged PR [#327](https://github.com/9renpoto/time-wise/pull/327) in [9renpoto/time-wise](https://github.com/9renpoto/time-wise)
-5. 🔒 Closed issue [#160](https://github.com/9renpoto/casemd/issues/160) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
+1. 🗣 Commented on [#336](https://github.com/9renpoto/time-wise/pull/336#issuecomment-7364536003) in [9renpoto/time-wise](https://github.com/9renpoto/time-wise)
+2. 🗣 Commented on [#519](https://github.com/9renpoto/vgmo/pull/519#issuecomment-7364333661) in [9renpoto/vgmo](https://github.com/9renpoto/vgmo)
+3. 🎉 Merged PR [#520](https://github.com/9renpoto/vgmo/pull/520) in [9renpoto/vgmo](https://github.com/9renpoto/vgmo)
+4. ℹ️ Assigned PR [#520](https://github.com/9renpoto/vgmo/pull/520) in [9renpoto/vgmo](https://github.com/9renpoto/vgmo)
+5. ℹ️ Labeled PR [#520](https://github.com/9renpoto/vgmo/pull/520) in [9renpoto/vgmo](https://github.com/9renpoto/vgmo)
 <!--END_SECTION:activity-->
