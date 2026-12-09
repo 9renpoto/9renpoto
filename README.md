@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#303](https://github.com/9renpoto/win/pull/303#issuecomment-7414014501) in [9renpoto/win](https://github.com/9renpoto/win)
-2. ❌ Closed PR [#1](https://github.com/9renpoto/9renpoto.github.io/pull/1) in [9renpoto/9renpoto.github.io](https://github.com/9renpoto/9renpoto.github.io)
-3. ❌ Closed PR [#1133](https://github.com/9renpoto/all-star-thanks/pull/1133) in [9renpoto/all-star-thanks](https://github.com/9renpoto/all-star-thanks)
-4. 🗣 Commented on [#336](https://github.com/9renpoto/time-wise/pull/336#issuecomment-7364536003) in [9renpoto/time-wise](https://github.com/9renpoto/time-wise)
-5. 🗣 Commented on [#519](https://github.com/9renpoto/vgmo/pull/519#issuecomment-7364333661) in [9renpoto/vgmo](https://github.com/9renpoto/vgmo)
+1. 🎉 Merged PR [#500](https://github.com/9renpoto/dotfiles/pull/500) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
+2. ℹ️ Assigned PR [#144](https://github.com/9renpoto/casemd/pull/144) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
+3. ℹ️ Assigned PR [#500](https://github.com/9renpoto/dotfiles/pull/500) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
+4. 💪 Opened PR [#500](https://github.com/9renpoto/dotfiles/pull/500) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
+5. 🗣 Commented on [#313](https://github.com/9renpoto/lens/issues/313#issuecomment-7542795570) in [9renpoto/lens](https://github.com/9renpoto/lens)
 <!--END_SECTION:activity-->
