@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#13117](https://github.com/9renpoto/upptime/issues/13117) in [9renpoto/upptime](https://github.com/9renpoto/upptime)
-2. ℹ️ Labeled issue [#13117](https://github.com/9renpoto/upptime/issues/13117) in [9renpoto/upptime](https://github.com/9renpoto/upptime)
-3. ❗ Opened issue [#13117](https://github.com/9renpoto/upptime/issues/13117) in [9renpoto/upptime](https://github.com/9renpoto/upptime)
-4. 🗣 Commented on [#13116](https://github.com/9renpoto/upptime/issues/13116#issuecomment-7600413936) in [9renpoto/upptime](https://github.com/9renpoto/upptime)
-5. 🔒 Closed issue [#13116](https://github.com/9renpoto/upptime/issues/13116) in [9renpoto/upptime](https://github.com/9renpoto/upptime)
+1. 🗣 Commented on [#13117](https://github.com/9renpoto/upptime/issues/13117#issuecomment-7682845395) in [9renpoto/upptime](https://github.com/9renpoto/upptime)
+2. 🔒 Closed issue [#13117](https://github.com/9renpoto/upptime/issues/13117) in [9renpoto/upptime](https://github.com/9renpoto/upptime)
+3. 🎉 Merged PR [#501](https://github.com/9renpoto/dotfiles/pull/501) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
+4. ℹ️ Assigned PR [#502](https://github.com/9renpoto/dotfiles/pull/502) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
+5. ℹ️ Assigned PR [#501](https://github.com/9renpoto/dotfiles/pull/501) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
 <!--END_SECTION:activity-->
