@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#329](https://github.com/9renpoto/lens/issues/329) in [9renpoto/lens](https://github.com/9renpoto/lens)
-2. 🗣 Commented on [#325](https://github.com/9renpoto/win/pull/325#issuecomment-7701973820) in [9renpoto/win](https://github.com/9renpoto/win)
-3. ℹ️ Assigned PR [#333](https://github.com/9renpoto/lens/pull/333) in [9renpoto/lens](https://github.com/9renpoto/lens)
-4. 💪 Opened PR [#333](https://github.com/9renpoto/lens/pull/333) in [9renpoto/lens](https://github.com/9renpoto/lens)
-5. 🗣 Commented on [#238](https://github.com/9renpoto/lens/issues/238#issuecomment-7700522275) in [9renpoto/lens](https://github.com/9renpoto/lens)
+1. ℹ️ Assigned PR [#16](https://github.com/9renpoto/castd/pull/16) in [9renpoto/castd](https://github.com/9renpoto/castd)
+2. ℹ️ Labeled PR [#16](https://github.com/9renpoto/castd/pull/16) in [9renpoto/castd](https://github.com/9renpoto/castd)
+3. ℹ️ Assigned PR [#15](https://github.com/9renpoto/castd/pull/15) in [9renpoto/castd](https://github.com/9renpoto/castd)
+4. ℹ️ Labeled PR [#15](https://github.com/9renpoto/castd/pull/15) in [9renpoto/castd](https://github.com/9renpoto/castd)
+5. ℹ️ Assigned PR [#14](https://github.com/9renpoto/castd/pull/14) in [9renpoto/castd](https://github.com/9renpoto/castd)
 <!--END_SECTION:activity-->
