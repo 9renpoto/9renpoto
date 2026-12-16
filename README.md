@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#13118](https://github.com/9renpoto/upptime/issues/13118) in [9renpoto/upptime](https://github.com/9renpoto/upptime)
-2. ℹ️ Assigned PR [#27](https://github.com/9renpoto/castd/pull/27) in [9renpoto/castd](https://github.com/9renpoto/castd)
-3. ℹ️ Labeled PR [#27](https://github.com/9renpoto/castd/pull/27) in [9renpoto/castd](https://github.com/9renpoto/castd)
-4. 💪 Opened PR [#27](https://github.com/9renpoto/castd/pull/27) in [9renpoto/castd](https://github.com/9renpoto/castd)
-5. ℹ️ Labeled issue [#13118](https://github.com/9renpoto/upptime/issues/13118) in [9renpoto/upptime](https://github.com/9renpoto/upptime)
+1. 🔒 Closed issue [#11](https://github.com/9renpoto/castd/issues/11) in [9renpoto/castd](https://github.com/9renpoto/castd)
+2. 🎉 Merged PR [#27](https://github.com/9renpoto/castd/pull/27) in [9renpoto/castd](https://github.com/9renpoto/castd)
+3. 🗣 Commented on [#27](https://github.com/9renpoto/castd/pull/27#issuecomment-7769175551) in [9renpoto/castd](https://github.com/9renpoto/castd)
+4. ❗ Opened issue [#13118](https://github.com/9renpoto/upptime/issues/13118) in [9renpoto/upptime](https://github.com/9renpoto/upptime)
+5. ℹ️ Assigned PR [#27](https://github.com/9renpoto/castd/pull/27) in [9renpoto/castd](https://github.com/9renpoto/castd)
 <!--END_SECTION:activity-->
