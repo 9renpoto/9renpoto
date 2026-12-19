@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#30](https://github.com/9renpoto/castd/pull/30) in [9renpoto/castd](https://github.com/9renpoto/castd)
-2. 🎉 Merged PR [#31](https://github.com/9renpoto/castd/pull/31) in [9renpoto/castd](https://github.com/9renpoto/castd)
-3. 🎉 Merged PR [#29](https://github.com/9renpoto/castd/pull/29) in [9renpoto/castd](https://github.com/9renpoto/castd)
-4. ℹ️ Assigned PR [#31](https://github.com/9renpoto/castd/pull/31) in [9renpoto/castd](https://github.com/9renpoto/castd)
-5. ℹ️ Labeled PR [#31](https://github.com/9renpoto/castd/pull/31) in [9renpoto/castd](https://github.com/9renpoto/castd)
+1. 🚀 Published release [v0.0.1](https://github.com/9renpoto/castd/releases/tag/v0.0.1) in [9renpoto/castd](https://github.com/9renpoto/castd)
+2. ℹ️ Assigned PR [#33](https://github.com/9renpoto/castd/pull/33) in [9renpoto/castd](https://github.com/9renpoto/castd)
+3. ℹ️ Labeled PR [#33](https://github.com/9renpoto/castd/pull/33) in [9renpoto/castd](https://github.com/9renpoto/castd)
+4. 💪 Opened PR [#33](https://github.com/9renpoto/castd/pull/33) in [9renpoto/castd](https://github.com/9renpoto/castd)
+5. ❌ Closed PR [#30](https://github.com/9renpoto/castd/pull/30) in [9renpoto/castd](https://github.com/9renpoto/castd)
 <!--END_SECTION:activity-->
