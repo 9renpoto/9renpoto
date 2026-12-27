@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#17](https://github.com/9renpoto/vvoxd/pull/17#issuecomment-8108275403) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
-2. 🗣 Commented on [#16](https://github.com/9renpoto/vvoxd/pull/16#issuecomment-8108274402) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
-3. 🗣 Commented on [#15](https://github.com/9renpoto/vvoxd/pull/15#issuecomment-8108273465) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
-4. 🗣 Commented on [#13](https://github.com/9renpoto/vvoxd/pull/13#issuecomment-8108272473) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
-5. 🗣 Commented on [#12](https://github.com/9renpoto/vvoxd/pull/12#issuecomment-8108271423) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
+1. ℹ️ Assigned PR [#2230](https://github.com/g59/nestjs-plugins/pull/2230) in [g59/nestjs-plugins](https://github.com/g59/nestjs-plugins)
+2. 💪 Opened PR [#2230](https://github.com/g59/nestjs-plugins/pull/2230) in [g59/nestjs-plugins](https://github.com/g59/nestjs-plugins)
+3. ℹ️ Labeled issue [#56](https://github.com/9renpoto/castd/issues/56) in [9renpoto/castd](https://github.com/9renpoto/castd)
+4. ❗ Opened issue [#56](https://github.com/9renpoto/castd/issues/56) in [9renpoto/castd](https://github.com/9renpoto/castd)
+5. ℹ️ Assigned issue [#56](https://github.com/9renpoto/castd/issues/56) in [9renpoto/castd](https://github.com/9renpoto/castd)
 <!--END_SECTION:activity-->
