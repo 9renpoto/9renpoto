@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#18](https://github.com/9renpoto/vvoxd/pull/18) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
-2. 🔒 Closed issue [#10](https://github.com/9renpoto/vvoxd/issues/10) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
-3. ℹ️ Assigned PR [#2230](https://github.com/g59/nestjs-plugins/pull/2230) in [g59/nestjs-plugins](https://github.com/g59/nestjs-plugins)
-4. 💪 Opened PR [#2230](https://github.com/g59/nestjs-plugins/pull/2230) in [g59/nestjs-plugins](https://github.com/g59/nestjs-plugins)
-5. ℹ️ Labeled issue [#56](https://github.com/9renpoto/castd/issues/56) in [9renpoto/castd](https://github.com/9renpoto/castd)
+1. ℹ️ Labeled PR [#235](https://github.com/9renpoto/.59/pull/235) in [9renpoto/.59](https://github.com/9renpoto/.59)
+2. ℹ️ Assigned PR [#235](https://github.com/9renpoto/.59/pull/235) in [9renpoto/.59](https://github.com/9renpoto/.59)
+3. 💪 Opened PR [#235](https://github.com/9renpoto/.59/pull/235) in [9renpoto/.59](https://github.com/9renpoto/.59)
+4. 🎉 Merged PR [#19](https://github.com/9renpoto/vvoxd/pull/19) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
+5. 🔒 Closed issue [#11](https://github.com/9renpoto/vvoxd/issues/11) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
 <!--END_SECTION:activity-->
