@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#235](https://github.com/9renpoto/.59/pull/235) in [9renpoto/.59](https://github.com/9renpoto/.59)
-2. ℹ️ Assigned PR [#235](https://github.com/9renpoto/.59/pull/235) in [9renpoto/.59](https://github.com/9renpoto/.59)
-3. 💪 Opened PR [#235](https://github.com/9renpoto/.59/pull/235) in [9renpoto/.59](https://github.com/9renpoto/.59)
-4. 🎉 Merged PR [#19](https://github.com/9renpoto/vvoxd/pull/19) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
-5. 🔒 Closed issue [#11](https://github.com/9renpoto/vvoxd/issues/11) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
+1. 🎉 Merged PR [#29](https://github.com/9renpoto/vvoxd/pull/29) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
+2. 🎉 Merged PR [#57](https://github.com/9renpoto/castd/pull/57) in [9renpoto/castd](https://github.com/9renpoto/castd)
+3. ℹ️ Assigned PR [#29](https://github.com/9renpoto/vvoxd/pull/29) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
+4. 💪 Opened PR [#29](https://github.com/9renpoto/vvoxd/pull/29) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
+5. ℹ️ Assigned PR [#57](https://github.com/9renpoto/castd/pull/57) in [9renpoto/castd](https://github.com/9renpoto/castd)
 <!--END_SECTION:activity-->
