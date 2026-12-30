@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2690](https://github.com/9renpoto/.59-node/pull/2690) in [9renpoto/.59-node](https://github.com/9renpoto/.59-node)
-2. 💪 Opened PR [#212](https://github.com/9renpoto/.59-rs/pull/212) in [9renpoto/.59-rs](https://github.com/9renpoto/.59-rs)
-3. 💪 Opened PR [#238](https://github.com/9renpoto/.59/pull/238) in [9renpoto/.59](https://github.com/9renpoto/.59)
-4. 🎉 Merged PR [#2](https://github.com/9renpoto/.github/pull/2) in [9renpoto/.github](https://github.com/9renpoto/.github)
-5. 🎉 Merged PR [#3](https://github.com/9renpoto/.github/pull/3) in [9renpoto/.github](https://github.com/9renpoto/.github)
+1. 🎉 Merged PR [#2694](https://github.com/9renpoto/.59-node/pull/2694) in [9renpoto/.59-node](https://github.com/9renpoto/.59-node)
+2. 🎉 Merged PR [#2693](https://github.com/9renpoto/.59-node/pull/2693) in [9renpoto/.59-node](https://github.com/9renpoto/.59-node)
+3. ℹ️ Assigned PR [#513](https://github.com/9renpoto/dotfiles/pull/513) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
+4. ℹ️ Assigned PR [#512](https://github.com/9renpoto/dotfiles/pull/512) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
+5. ℹ️ Assigned PR [#511](https://github.com/9renpoto/dotfiles/pull/511) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
 <!--END_SECTION:activity-->
