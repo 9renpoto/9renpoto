@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#60](https://github.com/9renpoto/castd/pull/60) in [9renpoto/castd](https://github.com/9renpoto/castd)
-2. ❌ Closed PR [#237](https://github.com/9renpoto/.59/pull/237) in [9renpoto/.59](https://github.com/9renpoto/.59)
-3. 🚀 Published release [v0.11.3](https://github.com/9renpoto/.59/releases/tag/v0.11.3) in [9renpoto/.59](https://github.com/9renpoto/.59)
-4. 🎉 Merged PR [#350](https://github.com/9renpoto/time-wise/pull/350) in [9renpoto/time-wise](https://github.com/9renpoto/time-wise)
-5. 💪 Opened PR [#190](https://github.com/9renpoto/casemd/pull/190) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
+1. 🎉 Merged PR [#9](https://github.com/9renpoto/caststage/pull/9) in [9renpoto/caststage](https://github.com/9renpoto/caststage)
+2. 💪 Opened PR [#9](https://github.com/9renpoto/caststage/pull/9) in [9renpoto/caststage](https://github.com/9renpoto/caststage)
+3. 🎉 Merged PR [#8](https://github.com/9renpoto/caststage/pull/8) in [9renpoto/caststage](https://github.com/9renpoto/caststage)
+4. 🎉 Merged PR [#7](https://github.com/9renpoto/caststage/pull/7) in [9renpoto/caststage](https://github.com/9renpoto/caststage)
+5. 💪 Opened PR [#8](https://github.com/9renpoto/caststage/pull/8) in [9renpoto/caststage](https://github.com/9renpoto/caststage)
 <!--END_SECTION:activity-->
