@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2694](https://github.com/9renpoto/.59-node/pull/2694) in [9renpoto/.59-node](https://github.com/9renpoto/.59-node)
-2. 🎉 Merged PR [#2693](https://github.com/9renpoto/.59-node/pull/2693) in [9renpoto/.59-node](https://github.com/9renpoto/.59-node)
-3. ℹ️ Assigned PR [#513](https://github.com/9renpoto/dotfiles/pull/513) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
-4. ℹ️ Assigned PR [#512](https://github.com/9renpoto/dotfiles/pull/512) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
-5. ℹ️ Assigned PR [#511](https://github.com/9renpoto/dotfiles/pull/511) in [9renpoto/dotfiles](https://github.com/9renpoto/dotfiles)
+1. 💪 Opened PR [#60](https://github.com/9renpoto/castd/pull/60) in [9renpoto/castd](https://github.com/9renpoto/castd)
+2. ❌ Closed PR [#237](https://github.com/9renpoto/.59/pull/237) in [9renpoto/.59](https://github.com/9renpoto/.59)
+3. 🚀 Published release [v0.11.3](https://github.com/9renpoto/.59/releases/tag/v0.11.3) in [9renpoto/.59](https://github.com/9renpoto/.59)
+4. 🎉 Merged PR [#350](https://github.com/9renpoto/time-wise/pull/350) in [9renpoto/time-wise](https://github.com/9renpoto/time-wise)
+5. 💪 Opened PR [#190](https://github.com/9renpoto/casemd/pull/190) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
 <!--END_SECTION:activity-->
