@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#10](https://github.com/9renpoto/caststage/pull/10) in [9renpoto/caststage](https://github.com/9renpoto/caststage)
-2. 💪 Opened PR [#10](https://github.com/9renpoto/caststage/pull/10) in [9renpoto/caststage](https://github.com/9renpoto/caststage)
-3. 🎉 Merged PR [#59](https://github.com/9renpoto/castd/pull/59) in [9renpoto/castd](https://github.com/9renpoto/castd)
-4. 🎉 Merged PR [#32](https://github.com/9renpoto/vvoxd/pull/32) in [9renpoto/vvoxd](https://github.com/9renpoto/vvoxd)
-5. 🎉 Merged PR [#64](https://github.com/9renpoto/castd/pull/64) in [9renpoto/castd](https://github.com/9renpoto/castd)
+1. 🎉 Merged PR [#193](https://github.com/9renpoto/casemd/pull/193) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
+2. ℹ️ Assigned PR [#193](https://github.com/9renpoto/casemd/pull/193) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
+3. ℹ️ Labeled PR [#193](https://github.com/9renpoto/casemd/pull/193) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
+4. 💪 Opened PR [#193](https://github.com/9renpoto/casemd/pull/193) in [9renpoto/casemd](https://github.com/9renpoto/casemd)
+5. 🎉 Merged PR [#10](https://github.com/9renpoto/caststage/pull/10) in [9renpoto/caststage](https://github.com/9renpoto/caststage)
 <!--END_SECTION:activity-->
